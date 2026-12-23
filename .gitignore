@@ -1,0 +1,54 @@
+# ---------- Secrets: never commit ----------
+# Firebase config (for the upcoming backend)
+google-services.json
+GoogleService-Info.plist
+.firebaserc
+*service-account*.json
+*serviceAccount*.json
+*firebase-adminsdk*.json
+.env
+.env.*
+
+# App signing
+*.jks
+*.keystore
+*.p12
+*.p8
+*.pem
+*.cer
+*.mobileprovision
+keystore.properties
+signing.properties
+
+# Paths of this machine
+local.properties
+
+# ---------- Real business data: never commit ----------
+*.xlsx
+*.xls
+*.csv
+
+# ---------- Build output ----------
+.gradle/
+.kotlin/
+build/
+captures/
+*.apk
+*.aab
+*.ipa
+*.hprof
+*.log
+output-metadata.json
+
+# ---------- Xcode ----------
+xcuserdata/
+DerivedData/
+*.xcuserstate
+*.xcscmblueprint
+
+# ---------- IDE and system ----------
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
