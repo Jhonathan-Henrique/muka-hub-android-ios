@@ -1,0 +1,6 @@
+<resources>
+    <color name="deep_teal">#013243</color>
+    <style name="Theme.MukaHub" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/deep_teal</item>
+    </style>
+</resources>
