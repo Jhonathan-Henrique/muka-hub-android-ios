@@ -6,6 +6,7 @@
 
 **From a heavy spreadsheet to one mobile app:<br>creators, negotiations in USD and BRL, bilingual briefings and approvals between Brazil 🇧🇷 and China 🇨🇳.**
 
+[![Build](https://img.shields.io/github/actions/workflow/status/Jhonathan-Henrique/muka-hub-android-ios/build.yml?branch=main&style=flat-square&logo=githubactions&logoColor=white&label=Android%20%2B%20iOS)](https://github.com/Jhonathan-Henrique/muka-hub-android-ios/actions/workflows/build.yml)
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.5-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Kotlin Multiplatform](https://img.shields.io/badge/Kotlin_Multiplatform-shared_code-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Compose Multiplatform](https://img.shields.io/badge/Compose_Multiplatform-1.12-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
@@ -25,7 +26,7 @@
 
 **Muka Hub** is a real business case. I work in influencer marketing operations, connecting Brazil with a company in China. All of our creator management lived in one very wide Google Sheets file. I designed and built this app to turn that manual routine into a fast mobile product, with a single Kotlin codebase for Android and iOS.
 
-> **Project status:** working MVP. It runs on Android, and the shared code compiles for iOS (`iosArm64` and `iosSimulatorArm64`). The iOS app has not been built and run in Xcode yet. Data lives in memory, so it resets when the app closes.
+> **Project status:** working MVP. It runs on Android and opens on the iPhone simulator. GitHub Actions builds both apps, runs the tests and opens the iOS app on a simulator. It has not been tested on a physical iPhone yet. Data lives in memory, so it resets when the app closes.
 
 > **Demo data:** every creator, price, message and team member shown in the app, in the code and in the screenshots is **fictional**. This repository contains no company data.
 
@@ -55,10 +56,11 @@ The "Influencer Management Tracker" spreadsheet had a column for everything: dat
     <td align="center"><img src="docs/screenshots/add.png" width="165" alt="New creator form converting BRL to USD while typing"><br><sub><b>Add creator</b></sub></td>
     <td align="center"><img src="docs/screenshots/briefings.png" width="165" alt="Message templates in Portuguese and English"><br><sub><b>Briefings</b></sub></td>
     <td align="center"><img src="docs/screenshots/chat.png" width="165" alt="Team chat with Brazil and China times"><br><sub><b>Team chat</b></sub></td>
+    <td align="center"><img src="docs/screenshots/iphone.png" width="165" alt="The same dashboard running on an iPhone simulator"><br><sub><b>On the iPhone</b></sub></td>
   </tr>
 </table>
 
-<div align="center"><sub>Captured on an Android emulator, with fictional creators, prices and people.</sub></div>
+<div align="center"><sub>Captured on an Android emulator and an iPhone simulator, with fictional creators, prices and people.</sub></div>
 
 ## Key features
 
@@ -186,7 +188,8 @@ Open the folder in Android Studio, choose **androidApp** and click **Run ▶**. 
 
 ## Next steps
 
-- [ ] Build and test the iOS app on a Mac with Xcode
+- [x] Build the iOS app with Xcode and open it on a simulator
+- [ ] Test every screen on a physical iPhone
 - [ ] Real persistence and sync with Firebase or a Ktor backend
 - [ ] Login, so each person writes in the chat with their own account
 - [ ] Import the current spreadsheet

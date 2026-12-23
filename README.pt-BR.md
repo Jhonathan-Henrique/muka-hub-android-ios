@@ -6,6 +6,7 @@
 
 **De uma planilha pesada para um só app:<br>creators, negociações em dólar e real, briefings bilíngues e aprovações entre Brasil 🇧🇷 e China 🇨🇳.**
 
+[![Build](https://img.shields.io/github/actions/workflow/status/Jhonathan-Henrique/muka-hub-android-ios/build.yml?branch=main&style=flat-square&logo=githubactions&logoColor=white&label=Android%20%2B%20iOS)](https://github.com/Jhonathan-Henrique/muka-hub-android-ios/actions/workflows/build.yml)
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.5-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Kotlin Multiplatform](https://img.shields.io/badge/Kotlin_Multiplatform-código_único-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Compose Multiplatform](https://img.shields.io/badge/Compose_Multiplatform-1.12-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
@@ -25,7 +26,7 @@
 
 O **Muka Hub** é um caso real de negócio. Eu trabalho na operação de marketing de influência, fazendo a ponte entre o Brasil e uma empresa na China. Toda a gestão de influenciadores era feita em uma planilha extensa do Google Sheets. Pensei e construí este app para transformar essa rotina manual em um produto ágil no celular, com um só código em Kotlin para Android e iOS.
 
-> **Situação do projeto:** MVP funcional. Ele roda no Android, e o código compartilhado compila para iOS (`iosArm64` e `iosSimulatorArm64`). O app iOS ainda não foi gerado e testado no Xcode. Os dados ficam em memória e voltam ao início quando o app é fechado.
+> **Situação do projeto:** MVP funcional. Ele roda no Android e abre no simulador do iPhone. O GitHub Actions compila os dois apps, roda os testes e abre o app iOS em um simulador. Ainda não foi testado em um iPhone físico. Os dados ficam em memória e voltam ao início quando o app é fechado.
 
 > **Dados de demonstração:** todos os creators, valores, mensagens e pessoas que aparecem no app, no código e nas fotos são **fictícios**. Este repositório não contém dados da empresa.
 
@@ -55,10 +56,11 @@ A planilha "Influencer Management Tracker" tinha coluna para tudo: data, @handle
     <td align="center"><img src="docs/screenshots/add.png" width="165" alt="Cadastro de creator convertendo real para dólar durante a digitação"><br><sub><b>Novo creator</b></sub></td>
     <td align="center"><img src="docs/screenshots/briefings.png" width="165" alt="Modelos de mensagem em português e inglês"><br><sub><b>Briefings</b></sub></td>
     <td align="center"><img src="docs/screenshots/chat.png" width="165" alt="Chat da equipe com os horários do Brasil e da China"><br><sub><b>Chat da equipe</b></sub></td>
+    <td align="center"><img src="docs/screenshots/iphone.png" width="165" alt="O mesmo painel aberto em um simulador de iPhone"><br><sub><b>No iPhone</b></sub></td>
   </tr>
 </table>
 
-<div align="center"><sub>Capturas feitas em emulador Android, com creators, valores e pessoas fictícios.</sub></div>
+<div align="center"><sub>Capturas feitas em emulador Android e simulador de iPhone, com creators, valores e pessoas fictícios.</sub></div>
 
 ## Principais funcionalidades
 
@@ -186,7 +188,8 @@ Abra a pasta no Android Studio, escolha **androidApp** e clique em **Run ▶**. 
 
 ## Próximos passos
 
-- [ ] Gerar e testar o app iOS em um Mac com Xcode
+- [x] Gerar o app iOS com o Xcode e abrir em um simulador
+- [ ] Testar todas as telas em um iPhone físico
 - [ ] Persistência real e sincronização com Firebase ou um backend em Ktor
 - [ ] Login, para cada pessoa escrever no chat com a própria conta
 - [ ] Importar a planilha atual
